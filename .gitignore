@@ -1,0 +1,34 @@
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache / tooling cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+
+# Generated experiment outputs
+results/*
+!results/.gitkeep
+!results/full/
+results/full/*
+!results/full/.gitkeep
+
+# Local logs / temp files
+*.log
+*.tmp
+*.temp
+
+# Local training artifacts
+trainer_great/

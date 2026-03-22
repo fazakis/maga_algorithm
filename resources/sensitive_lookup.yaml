@@ -1,0 +1,15 @@
+openml::diabetes:
+  source: local_copy_of_openml
+  column: Age
+  type: numeric
+  numeric_binning:
+    method: median
+  missing_policy: drop
+  notes: "Uses real dataset column Age (numeric split on TRAIN median)."
+
+local::nhanes-derived-diabetes-subset-2000:
+  source: local_csv
+  column: Sex
+  type: binary
+  missing_policy: drop
+  notes: "Uses real dataset column Sex (binary groups as observed in TRAIN split)."
